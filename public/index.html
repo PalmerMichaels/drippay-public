@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meeting Booking Assistant Demo</title>
+    <link rel="stylesheet" href="/public/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Clean-room scheduling concept</p>
+          <h1>Meeting booking assistant for synthetic outreach queues</h1>
+          <p>
+            Explore how a meeting assistant could rank contacts, find availability,
+            prepare reviewable outreach, and create mock calendar holds without
+            touching real email or calendar systems.
+          </p>
+        </div>
+        <aside class="control-panel">
+          <label for="goal-select">Meeting goal</label>
+          <select id="goal-select"></select>
+          <p id="goal-description"></p>
+          <button id="generate-plan" type="button">Generate booking plan</button>
+        </aside>
+      </section>
+
+      <section id="summary" class="summary-grid" aria-label="Scheduling summary"></section>
+
+      <section class="split-layout">
+        <div>
+          <div class="section-heading">
+            <p class="eyebrow">Assistant recommendations</p>
+            <h2>Ranked meeting plan</h2>
+          </div>
+          <div id="suggestions" class="suggestion-list"></div>
+        </div>
+        <aside>
+          <div id="integration-summary" class="integration-box"></div>
+          <div class="section-heading compact">
+            <p class="eyebrow">Operator queue</p>
+            <h2>Task board</h2>
+          </div>
+          <div id="task-board" class="task-board"></div>
+        </aside>
+      </section>
+    </main>
+
+    <script type="module" src="/dist/src/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "drippay-public",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Clean-room TypeScript demo for an AI meeting-booking assistant using synthetic data and mocked integrations.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node dist/tests/scheduler.validation.js",
+    "start": "npm run build && node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
